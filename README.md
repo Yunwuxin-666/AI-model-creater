@@ -47,4 +47,4 @@ $AI-model-creater 为女装电商设计一位 25–30 岁的欧美成年模特�
 
 - [SKILL.md](SKILL.md) 包含工作流程、四类标准图规格与一致性验收方法。
 - [随机灵感指南](references/random-seed-ideation.md) 用于初稿和换方案时探索尚未锁定的设计字段。
-- [可复制的调用示例](examples/usage.md) 涵盖参考图复用、时装主视觉和局部修正。
+- [可复制的使用示例](examples/usage.md) 涵盖正面定脸、参考图复用、时装主视觉和局部修正。
